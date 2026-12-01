@@ -108,7 +108,8 @@
     "Université Côte d'Azur, CNRS, INRIA, I3S": "Université Côte d'Azur",
     "Université Jean Monnet, Laboratoire Hubert Curien, UMR CNRS 5516, Saint-Étienne, France": "Université Jean Monnet",
     "UNIST": "Ulsan National Institute of Science and Technology",
-    "AIRI, Skoltech": "Skolkovo Institute of Science and Technology"
+    "AIRI, Skoltech": "Skolkovo Institute of Science and Technology",
+    "University of Melbourne": "The University of Melbourne"
   },
   "logo_domains": {
     "University of Liverpool": "www.liverpool.ac.uk",
@@ -283,7 +284,9 @@
     "Imperial College London": "imperial.ac.uk",
     "University of Opole": "uni.opole.pl",
     "Ulsan National Institute of Science and Technology": "unist.ac.kr",
-    "Skolkovo Institute of Science and Technology": "skoltech.ru"
+    "Skolkovo Institute of Science and Technology": "skoltech.ru",
+    "Stanford University": "stanford.edu",
+    "The University of Melbourne": "unimelb.edu.au"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1484,6 +1487,20 @@
       "lng": 37.36836,
       "city": "Skolkovo",
       "country": "Russia",
+      "precision": "city"
+    },
+    "Stanford University": {
+      "lat": 37.42411,
+      "lng": -122.16608,
+      "city": "Stanford",
+      "country": "United States",
+      "precision": "city"
+    },
+    "The University of Melbourne": {
+      "lat": -37.814,
+      "lng": 144.96332,
+      "city": "Melbourne",
+      "country": "Australia",
       "precision": "city"
     }
   }

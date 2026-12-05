@@ -286,7 +286,8 @@
     "Ulsan National Institute of Science and Technology": "unist.ac.kr",
     "Skolkovo Institute of Science and Technology": "skoltech.ru",
     "Stanford University": "stanford.edu",
-    "The University of Melbourne": "unimelb.edu.au"
+    "The University of Melbourne": "unimelb.edu.au",
+    "University of Cambridge": "cam.ac.uk"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1501,6 +1502,13 @@
       "lng": 144.96332,
       "city": "Melbourne",
       "country": "Australia",
+      "precision": "city"
+    },
+    "University of Cambridge": {
+      "lat": 52.2,
+      "lng": 0.11667,
+      "city": "Cambridge",
+      "country": "United Kingdom",
       "precision": "city"
     }
   }

@@ -287,7 +287,8 @@
     "Skolkovo Institute of Science and Technology": "skoltech.ru",
     "Stanford University": "stanford.edu",
     "The University of Melbourne": "unimelb.edu.au",
-    "University of Cambridge": "cam.ac.uk"
+    "University of Cambridge": "cam.ac.uk",
+    "University of Moratuwa": "uom.lk"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1509,6 +1510,13 @@
       "lng": 0.11667,
       "city": "Cambridge",
       "country": "United Kingdom",
+      "precision": "city"
+    },
+    "University of Moratuwa": {
+      "lat": 6.773,
+      "lng": 79.8816,
+      "city": "Moratuwa",
+      "country": "Sri Lanka",
       "precision": "city"
     }
   }

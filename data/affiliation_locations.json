@@ -109,7 +109,8 @@
     "Université Jean Monnet, Laboratoire Hubert Curien, UMR CNRS 5516, Saint-Étienne, France": "Université Jean Monnet",
     "UNIST": "Ulsan National Institute of Science and Technology",
     "AIRI, Skoltech": "Skolkovo Institute of Science and Technology",
-    "University of Melbourne": "The University of Melbourne"
+    "University of Melbourne": "The University of Melbourne",
+    "Preferred Networks": "Preferred Networks (Japan)"
   },
   "logo_domains": {
     "University of Liverpool": "www.liverpool.ac.uk",
@@ -288,7 +289,8 @@
     "Stanford University": "stanford.edu",
     "The University of Melbourne": "unimelb.edu.au",
     "University of Cambridge": "cam.ac.uk",
-    "University of Moratuwa": "uom.lk"
+    "University of Moratuwa": "uom.lk",
+    "Preferred Networks (Japan)": "preferred.jp"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1517,6 +1519,13 @@
       "lng": 79.8816,
       "city": "Moratuwa",
       "country": "Sri Lanka",
+      "precision": "city"
+    },
+    "Preferred Networks (Japan)": {
+      "lat": 35.6895,
+      "lng": 139.69171,
+      "city": "Tokyo",
+      "country": "Japan",
       "precision": "city"
     }
   }

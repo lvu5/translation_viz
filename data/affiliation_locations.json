@@ -290,7 +290,8 @@
     "The University of Melbourne": "unimelb.edu.au",
     "University of Cambridge": "cam.ac.uk",
     "University of Moratuwa": "uom.lk",
-    "Preferred Networks (Japan)": "preferred.jp"
+    "Preferred Networks (Japan)": "preferred.jp",
+    "Massey University": "massey.ac.nz"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1526,6 +1527,13 @@
       "lng": 139.69171,
       "city": "Tokyo",
       "country": "Japan",
+      "precision": "city"
+    },
+    "Massey University": {
+      "lat": -40.35636,
+      "lng": 175.61113,
+      "city": "Palmerston North",
+      "country": "New Zealand",
       "precision": "city"
     }
   }

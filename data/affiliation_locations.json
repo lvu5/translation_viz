@@ -291,7 +291,8 @@
     "University of Cambridge": "cam.ac.uk",
     "University of Moratuwa": "uom.lk",
     "Preferred Networks (Japan)": "preferred.jp",
-    "Massey University": "massey.ac.nz"
+    "Massey University": "massey.ac.nz",
+    "National Taiwan University": "ntu.edu.tw"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1534,6 +1535,13 @@
       "lng": 175.61113,
       "city": "Palmerston North",
       "country": "New Zealand",
+      "precision": "city"
+    },
+    "National Taiwan University": {
+      "lat": 25.05306,
+      "lng": 121.52639,
+      "city": "Taipei",
+      "country": "Taiwan",
       "precision": "city"
     }
   }

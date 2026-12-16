@@ -293,7 +293,8 @@
     "Preferred Networks (Japan)": "preferred.jp",
     "Massey University": "massey.ac.nz",
     "National Taiwan University": "ntu.edu.tw",
-    "University of Manchester": "manchester.ac.uk"
+    "University of Manchester": "manchester.ac.uk",
+    "University of Milan": "unimi.it"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1550,6 +1551,13 @@
       "lng": -2.23743,
       "city": "Manchester",
       "country": "United Kingdom",
+      "precision": "city"
+    },
+    "University of Milan": {
+      "lat": 45.46427,
+      "lng": 9.18951,
+      "city": "Milan",
+      "country": "Italy",
       "precision": "city"
     }
   }

@@ -292,7 +292,8 @@
     "University of Moratuwa": "uom.lk",
     "Preferred Networks (Japan)": "preferred.jp",
     "Massey University": "massey.ac.nz",
-    "National Taiwan University": "ntu.edu.tw"
+    "National Taiwan University": "ntu.edu.tw",
+    "University of Manchester": "manchester.ac.uk"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1542,6 +1543,13 @@
       "lng": 121.52639,
       "city": "Taipei",
       "country": "Taiwan",
+      "precision": "city"
+    },
+    "University of Manchester": {
+      "lat": 53.48095,
+      "lng": -2.23743,
+      "city": "Manchester",
+      "country": "United Kingdom",
       "precision": "city"
     }
   }

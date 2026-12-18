@@ -294,7 +294,8 @@
     "Massey University": "massey.ac.nz",
     "National Taiwan University": "ntu.edu.tw",
     "University of Manchester": "manchester.ac.uk",
-    "University of Milan": "unimi.it"
+    "University of Milan": "unimi.it",
+    "Texas A&M University": "tamu.edu"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1558,6 +1559,13 @@
       "lng": 9.18951,
       "city": "Milan",
       "country": "Italy",
+      "precision": "city"
+    },
+    "Texas A&M University": {
+      "lat": 30.62798,
+      "lng": -96.33441,
+      "city": "College Station",
+      "country": "United States",
       "precision": "city"
     }
   }

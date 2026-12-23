@@ -1567,6 +1567,13 @@
       "city": "College Station",
       "country": "United States",
       "precision": "city"
+    },
+    "Kyoto University": {
+      "lat": 35.02107,
+      "lng": 135.75385,
+      "city": "Kyoto",
+      "country": "Japan",
+      "precision": "city"
     }
   }
 }

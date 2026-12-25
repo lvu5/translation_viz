@@ -295,7 +295,8 @@
     "National Taiwan University": "ntu.edu.tw",
     "University of Manchester": "manchester.ac.uk",
     "University of Milan": "unimi.it",
-    "Texas A&M University": "tamu.edu"
+    "Texas A&M University": "tamu.edu",
+    "Beijing Institute of Technology": "bit.edu.cn"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1573,6 +1574,13 @@
       "lng": 135.75385,
       "city": "Kyoto",
       "country": "Japan",
+      "precision": "city"
+    },
+    "Beijing Institute of Technology": {
+      "lat": 39.9075,
+      "lng": 116.39723,
+      "city": "Beijing",
+      "country": "China",
       "precision": "city"
     }
   }

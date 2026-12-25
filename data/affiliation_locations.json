@@ -296,7 +296,8 @@
     "University of Manchester": "manchester.ac.uk",
     "University of Milan": "unimi.it",
     "Texas A&M University": "tamu.edu",
-    "Beijing Institute of Technology": "bit.edu.cn"
+    "Beijing Institute of Technology": "bit.edu.cn",
+    "Zhejiang University": "zju.edu.cn"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1580,6 +1581,13 @@
       "lat": 39.9075,
       "lng": 116.39723,
       "city": "Beijing",
+      "country": "China",
+      "precision": "city"
+    },
+    "Zhejiang University": {
+      "lat": 30.29365,
+      "lng": 120.16142,
+      "city": "Hangzhou",
       "country": "China",
       "precision": "city"
     }

@@ -110,7 +110,8 @@
     "UNIST": "Ulsan National Institute of Science and Technology",
     "AIRI, Skoltech": "Skolkovo Institute of Science and Technology",
     "University of Melbourne": "The University of Melbourne",
-    "Preferred Networks": "Preferred Networks (Japan)"
+    "Preferred Networks": "Preferred Networks (Japan)",
+    "SDAIA–KFUPM Joint Research Center for AI (JRCAI), KFUPM, Saudi Arabia": "King Fahd University of Petroleum and Minerals"
   },
   "logo_domains": {
     "University of Liverpool": "www.liverpool.ac.uk",
@@ -297,7 +298,8 @@
     "University of Milan": "unimi.it",
     "Texas A&M University": "tamu.edu",
     "Beijing Institute of Technology": "bit.edu.cn",
-    "Zhejiang University": "zju.edu.cn"
+    "Zhejiang University": "zju.edu.cn",
+    "King Fahd University of Petroleum and Minerals": "kfupm.edu.sa"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1589,6 +1591,13 @@
       "lng": 120.16142,
       "city": "Hangzhou",
       "country": "China",
+      "precision": "city"
+    },
+    "King Fahd University of Petroleum and Minerals": {
+      "lat": 26.28864,
+      "lng": 50.11396,
+      "city": "Dhahran",
+      "country": "Saudi Arabia",
       "precision": "city"
     }
   }

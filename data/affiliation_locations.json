@@ -111,7 +111,8 @@
     "AIRI, Skoltech": "Skolkovo Institute of Science and Technology",
     "University of Melbourne": "The University of Melbourne",
     "Preferred Networks": "Preferred Networks (Japan)",
-    "SDAIA–KFUPM Joint Research Center for AI (JRCAI), KFUPM, Saudi Arabia": "King Fahd University of Petroleum and Minerals"
+    "SDAIA–KFUPM Joint Research Center for AI (JRCAI), KFUPM, Saudi Arabia": "King Fahd University of Petroleum and Minerals",
+    "Comenius University in Bratislava": "Comenius University Bratislava"
   },
   "logo_domains": {
     "University of Liverpool": "www.liverpool.ac.uk",
@@ -299,7 +300,8 @@
     "Texas A&M University": "tamu.edu",
     "Beijing Institute of Technology": "bit.edu.cn",
     "Zhejiang University": "zju.edu.cn",
-    "King Fahd University of Petroleum and Minerals": "kfupm.edu.sa"
+    "King Fahd University of Petroleum and Minerals": "kfupm.edu.sa",
+    "Comenius University Bratislava": "uniba.sk"
   },
   "logo_files": {
     "Hebrew University of Jerusalem": "assets/logos/cache/HUJI_LogoEng_only.jpg",
@@ -1598,6 +1600,13 @@
       "lng": 50.11396,
       "city": "Dhahran",
       "country": "Saudi Arabia",
+      "precision": "city"
+    },
+    "Comenius University Bratislava": {
+      "lat": 48.14816,
+      "lng": 17.10674,
+      "city": "Bratislava",
+      "country": "Slovakia",
       "precision": "city"
     }
   }

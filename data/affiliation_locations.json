@@ -1608,6 +1608,13 @@
       "city": "Bratislava",
       "country": "Slovakia",
       "precision": "city"
+    },
+    "Azerbaijan National Aerospace Agency": {
+      "lat": 40.37767,
+      "lng": 49.89201,
+      "city": "Baku",
+      "country": "Azerbaijan",
+      "precision": "city"
     }
   }
 }

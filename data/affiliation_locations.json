@@ -113,7 +113,8 @@
     "Preferred Networks": "Preferred Networks (Japan)",
     "SDAIA–KFUPM Joint Research Center for AI (JRCAI), KFUPM, Saudi Arabia": "King Fahd University of Petroleum and Minerals",
     "Comenius University in Bratislava": "Comenius University Bratislava",
-    "Technical University of Berlin": "Technische Universität Berlin"
+    "Technical University of Berlin": "Technische Universität Berlin",
+    "LILT, Inc.": "Lega Italiana per la Lotta ai Tumori"
   },
   "logo_domains": {
     "University of Liverpool": "www.liverpool.ac.uk",
@@ -1615,6 +1616,13 @@
       "lng": 49.89201,
       "city": "Baku",
       "country": "Azerbaijan",
+      "precision": "city"
+    },
+    "Lega Italiana per la Lotta ai Tumori": {
+      "lat": 41.89193,
+      "lng": 12.51133,
+      "city": "Rome",
+      "country": "Italy",
       "precision": "city"
     }
   }
